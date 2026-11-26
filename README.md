@@ -4,6 +4,6 @@
 
 Windows x64. ZIP vollständig entpacken und Orbit.exe starten.
 
-Alle Downloads hier sind Testversionen. Die neuen Lyrics-Modi werden ergänzt, sobald sie geprüft sind. Der Download-Link bleibt gleich.
+Dieser feste Link liefert immer das neueste veröffentlichte Testpaket. Bereits heruntergeladene ZIP-Dateien aktualisieren sich nicht automatisch.
 
 Dieses Repository enthält ausschließlich Testpakete und Download-Hinweise.
