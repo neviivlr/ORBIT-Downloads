@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "language": "en",
+  "releaseId": 463853223,
+  "version": "1.1.0",
+  "tag": "test-1.1.0-de74cba6",
+  "build": "de74cba6",
+  "sourceRevision": "de74cba62ac964584d50d3ae55fad8ee19d96f8b",
+  "publishedAt": "2026-11-30T19:42:56Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-de74cba6/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-de74cba6",
+  "bytes": 1249358530,
+  "sha256": "562fb2e139826d1f82586f0b7642cd19a508a37f785c0c246e70e2313a86552f",
+  "changes": [
+    "Added the GameSir G7 Pro. Reworked the PlayStation, Xbox and Switch Pro controller overlays using physical references for the shoulders, sticks, buttons and shell edges.",
+    "Skins and imported artwork retain the controller's surface relief. The Xbox Series rear shell can be colored separately, and the skin editor opens on the selected controller model.",
+    "Switch between Matte and Glossy beside Copy OBS link. The finish is saved per design. Plastic grips reflect less light, and rubber grips stay matte.",
+    "Studio keeps the preview visible beside the skin, format or character library. Favorites and filters help find presets and characters.",
+    "Expanded the Anima library. Imports have names and categories, with optional community sharing.",
+    "Controller and keyboard/mouse assets are prepared ahead of use. Keycap previews and saved layout artwork render in the background.",
+    "Artwork stays sharp while moving it in the controller skin editor. Color details open in place and the eyedropper works with ORBIT visible."
+  ],
+  "previous": {
+    "id": 461085451,
+    "tag": "test-1.1.0-68bf781a",
+    "version": "1.1.0",
+    "build": "68bf781a",
+    "publishedAt": "2026-11-27T21:38:20Z"
+  }
+}
