@@ -1,30 +1,28 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 463853223,
+  "releaseId": 466578934,
   "version": "1.1.0",
-  "tag": "test-1.1.0-de74cba6",
-  "build": "de74cba6",
-  "sourceRevision": "de74cba62ac964584d50d3ae55fad8ee19d96f8b",
-  "publishedAt": "2026-11-30T19:42:56Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-de74cba6/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-de74cba6",
-  "bytes": 1249358530,
-  "sha256": "562fb2e139826d1f82586f0b7642cd19a508a37f785c0c246e70e2313a86552f",
+  "tag": "test-1.1.0-af07b605",
+  "build": "af07b605",
+  "sourceRevision": "af07b60586e0261855bee20d07ab09860d557b29",
+  "publishedAt": "2026-12-02T16:22:08Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-af07b605/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-af07b605",
+  "bytes": 1804143033,
+  "sha256": "10e8c3d7c3e059fc7f7e7ab4240cdbd7398f4363492461829bc6f162d8a3fb9f",
   "changes": [
-    "Added the GameSir G7 Pro. Reworked the PlayStation, Xbox and Switch Pro controller overlays using physical references for the shoulders, sticks, buttons and shell edges.",
-    "Skins and imported artwork retain the controller's surface relief. The Xbox Series rear shell can be colored separately, and the skin editor opens on the selected controller model.",
-    "Switch between Matte and Glossy beside Copy OBS link. The finish is saved per design. Plastic grips reflect less light, and rubber grips stay matte.",
-    "Studio keeps the preview visible beside the skin, format or character library. Favorites and filters help find presets and characters.",
-    "Expanded the Anima library. Imports have names and categories, with optional community sharing.",
-    "Controller and keyboard/mouse assets are prepared ahead of use. Keycap previews and saved layout artwork render in the background.",
-    "Artwork stays sharp while moving it in the controller skin editor. Color details open in place and the eyedropper works with ORBIT visible."
+    "Standardized English labels, dialogs, help text, and controller color names.",
+    "Thumbsticks keep their shape when clicked and tilt toward live movement.",
+    "Large Anima characters have their own drag handle and can move across both axes in the placement preview and OBS.",
+    "Workspace scrolling follows rendered frames and preserves precision-wheel input.",
+    "Controller catalogs reuse matching packaged previews for quicker browsing."
   ],
   "previous": {
-    "id": 461085451,
-    "tag": "test-1.1.0-68bf781a",
+    "id": 463853223,
     "version": "1.1.0",
-    "build": "68bf781a",
-    "publishedAt": "2026-11-27T21:38:20Z"
+    "tag": "test-1.1.0-de74cba6",
+    "publishedAt": "2026-11-30T19:42:56Z",
+    "build": "de74cba6"
   }
 }
