@@ -1,28 +1,33 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 466578934,
+  "releaseId": 470698523,
   "version": "1.1.0",
-  "tag": "test-1.1.0-af07b605",
-  "build": "af07b605",
-  "sourceRevision": "af07b60586e0261855bee20d07ab09860d557b29",
-  "publishedAt": "2026-12-02T16:22:08Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-af07b605/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-af07b605",
-  "bytes": 1804143033,
-  "sha256": "10e8c3d7c3e059fc7f7e7ab4240cdbd7398f4363492461829bc6f162d8a3fb9f",
+  "tag": "test-1.1.0-0b6404a0",
+  "build": "0b6404a0",
+  "sourceRevision": "0b6404a0c13dbcf3c873e03fdf86208ab63d79a9",
+  "publishedAt": "2026-12-05T22:20:25Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-0b6404a0/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-0b6404a0",
+  "bytes": 1814466989,
+  "sha256": "c34bd47387719b39bd367aa8850237de16f9720a58e0748e3a3a610ff1b0be7e",
   "changes": [
-    "Standardized English labels, dialogs, help text, and controller color names.",
-    "Thumbsticks keep their shape when clicked and tilt toward live movement.",
-    "Large Anima characters have their own drag handle and can move across both axes in the placement preview and OBS.",
-    "Workspace scrolling follows rendered frames and preserves precision-wheel input.",
-    "Controller catalogs reuse matching packaged previews for quicker browsing."
+    "Unified the Studio layout with a resizable preview/settings split, consistent placement controls and output bars that stay on one line.",
+    "Updated shared controls, tabs, selection states and dialogs throughout the app.",
+    "Profiles and memberships now open as pages with back navigation. Profile cards support custom theme colors, and plan comparisons use a clearer layout.",
+    "Controller direction pads rock as one part, glossy triggers react to presses, and DualSense lighting and grip seams follow the controller geometry more closely.",
+    "The Creator uses the same factory controller geometry as Studio, desktop and OBS, including the correct boundaries for custom colors and artwork.",
+    "Improved controller and keycap catalog scrolling, artwork loading and saved-design previews.",
+    "Keyboard overlays can show only pressed keys and hide the mouse-movement marker. Saved layout edits and deletions are handled more consistently.",
+    "OBS setup and desktop profiles share one Outputs view. ORBIT can optionally start with Windows.",
+    "The Anima library supports category, series and recent-use filters, with file previews before import.",
+    "Music playback stays visible during brief session failures. Lyrics use verified word timing when available, with fewer redundant frame updates."
   ],
   "previous": {
-    "id": 463853223,
+    "publishedAt": "2026-12-02T16:22:08Z",
+    "id": 466578934,
+    "tag": "test-1.1.0-af07b605",
     "version": "1.1.0",
-    "tag": "test-1.1.0-de74cba6",
-    "publishedAt": "2026-11-30T19:42:56Z",
-    "build": "de74cba6"
+    "build": "af07b605"
   }
 }
