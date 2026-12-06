@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 470965248,
-  "version": "1.1.0",
-  "tag": "test-1.1.0-cc2663a7",
-  "build": "cc2663a7",
-  "sourceRevision": "cc2663a7922fd590814e70b34be5e6529a443a28",
-  "publishedAt": "2026-12-06T06:46:42Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-cc2663a7/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-cc2663a7",
-  "bytes": 1814619066,
-  "sha256": "66716836d419a1ad6be5109dba8d49b3038a836bc5d449ec058a800b81b85343",
+  "releaseId": 471461311,
+  "version": "1.1.1",
+  "tag": "test-1.1.1-4d0126c9",
+  "build": "4d0126c9",
+  "sourceRevision": "4d0126c98871c61cab13ecda3a3ed94eeb97d477",
+  "publishedAt": "2026-12-06T19:16:19Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.1-4d0126c9/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.1-4d0126c9",
+  "bytes": 1814661753,
+  "sha256": "665a8676b05582482d7e83022c22047a8e1574c0a15cd6ca0c33d4d93670dd1a",
   "changes": [
-    "Home rotates saved designs and shows current release notes when there is no announcement.",
-    "Controller Studio combines connection, buttons and sticks in one settings tab. Saved controller skins can reopen in the editor.",
-    "Switching a custom controller between Matte and Glossy keeps the lower shell consistent.",
-    "Keyboard Studio separates saved overlays, keyboard designs and mice. Mouse previews load while you browse, and Customize mouse opens the creator directly.",
-    "My profile has a Published designs tab and can share published work to Discord. Community cards link to the same creator profile.",
-    "Settings now includes notification preferences and a single Privacy & safety tab. The Discord panel focuses on support, bug reports and the roadmap.",
-    "Each Anima has its own Desktop and OBS switches. All selected Animas use one OBS source.",
-    "The Discord test-build card includes an updater for existing installations that keeps settings and skins in place."
+    "Controller and keyboard creators highlight the parts covered by the selection rectangle while you drag. The keyboard creator tabs now match Studio.",
+    "Custom controller skins reopen with their own artwork and animations. Gallery skins can be edited and saved as separate custom skins.",
+    "Studio galleries remember one of three tile sizes. Keyboard previews reuse cached images while you browse.",
+    "The mouse side buttons go back and forward in ORBIT.",
+    "Home shows up to six collection designs when there is room and rotates them every eight seconds.",
+    "Color details put the hue handle on the spectrum and keep up to sixteen recent colors.",
+    "Profile controls preview the selected fonts, effects and frames. Profile backgrounds use a two-color gradient. Plus and Pro badges keep their size across fonts, and creator honours are easier to see.",
+    "The four Share a design options stay on the chooser while preparing the submission. Comment and discussion actions appear over the message itself."
   ],
   "previous": {
-    "publishedAt": "2026-12-05T22:20:25Z",
-    "id": 470698523,
-    "build": "0b6404a0",
-    "tag": "test-1.1.0-0b6404a0",
-    "version": "1.1.0"
+    "publishedAt": "2026-12-06T06:46:42Z",
+    "tag": "test-1.1.0-cc2663a7",
+    "build": "cc2663a7",
+    "version": "1.1.0",
+    "id": 470965248
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-cc2663a7/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.1-4d0126c9/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925944,
-    "sha256": "6a131de4fda77364b58afca58328df5bd907f713c0fd9ac0aac85e7a138126fc"
+    "sha256": "7939f394af5628160eb5b8b52a763c46fe69364b7aa94bd05d6d29829b738cbb"
   }
 }
