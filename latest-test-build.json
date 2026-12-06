@@ -1,36 +1,29 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 471461311,
-  "version": "1.1.1",
-  "tag": "test-1.1.1-4d0126c9",
-  "build": "4d0126c9",
-  "sourceRevision": "4d0126c98871c61cab13ecda3a3ed94eeb97d477",
-  "publishedAt": "2026-12-06T19:16:19Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.1-4d0126c9/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.1-4d0126c9",
-  "bytes": 1814661753,
-  "sha256": "665a8676b05582482d7e83022c22047a8e1574c0a15cd6ca0c33d4d93670dd1a",
+  "releaseId": 471542006,
+  "version": "1.1.2",
+  "tag": "test-1.1.2-6012c12e",
+  "build": "6012c12e",
+  "sourceRevision": "6012c12ef5a1b12aa07a164571b249bd8830ec7f",
+  "publishedAt": "2026-12-06T21:15:59Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.2-6012c12e/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.2-6012c12e",
+  "bytes": 1814668434,
+  "sha256": "ba342db9823620a0def04b312cd187a77af2b84350944f3235440c7cedb5e474",
   "changes": [
-    "Controller and keyboard creators highlight the parts covered by the selection rectangle while you drag. The keyboard creator tabs now match Studio.",
-    "Custom controller skins reopen with their own artwork and animations. Gallery skins can be edited and saved as separate custom skins.",
-    "Studio galleries remember one of three tile sizes. Keyboard previews reuse cached images while you browse.",
-    "The mouse side buttons go back and forward in ORBIT.",
-    "Home shows up to six collection designs when there is room and rotates them every eight seconds.",
-    "Color details put the hue handle on the spectrum and keep up to sixteen recent colors.",
-    "Profile controls preview the selected fonts, effects and frames. Profile backgrounds use a two-color gradient. Plus and Pro badges keep their size across fonts, and creator honours are easier to see.",
-    "The four Share a design options stay on the chooser while preparing the submission. Comment and discussion actions appear over the message itself."
+    "Music overlays can appear on each track change and fade out after an adjustable 1–60 seconds. The option is available for Desktop and OBS in Music Studio."
   ],
   "previous": {
-    "publishedAt": "2026-12-06T06:46:42Z",
-    "tag": "test-1.1.0-cc2663a7",
-    "build": "cc2663a7",
-    "version": "1.1.0",
-    "id": 470965248
+    "version": "1.1.1",
+    "publishedAt": "2026-12-06T19:16:19Z",
+    "tag": "test-1.1.1-4d0126c9",
+    "build": "4d0126c9",
+    "id": 471461311
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.1-4d0126c9/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.2-6012c12e/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925944,
-    "sha256": "7939f394af5628160eb5b8b52a763c46fe69364b7aa94bd05d6d29829b738cbb"
+    "sha256": "e68b10b49ea44c35f6743d5b6a3714d6b431ae17b2d4d0f33b96cc68a8e97873"
   }
 }
