@@ -1,9 +1,6 @@
-# ORBIT Testversion
+# ORBIT Test Build
 
-[Neueste Testversion herunterladen](https://github.com/neviivlr/ORBIT-Downloads/releases/latest/download/ORBIT-Test-Windows-x64.zip)
+- [Download for Windows](https://github.com/neviivlr/ORBIT-Downloads/releases/latest/download/ORBIT-Test-Windows-x64.zip) · Extract the ZIP and open Orbit.exe.
+- [Update ORBIT](https://github.com/neviivlr/ORBIT-Downloads/releases/latest/download/ORBIT-Test-Update-Windows-x64.exe) · Exit the existing test build from the system tray and run the updater.
 
-Windows x64. ZIP vollständig entpacken und Orbit.exe starten.
-
-Dieser feste Link liefert immer das neueste veröffentlichte Testpaket. Bereits heruntergeladene ZIP-Dateien aktualisieren sich nicht automatisch.
-
-Dieses Repository enthält ausschließlich Testpakete und Download-Hinweise.
+These links always point to the latest published Windows x64 test build.
