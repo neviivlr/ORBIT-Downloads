@@ -1,33 +1,36 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 470698523,
+  "releaseId": 470965248,
   "version": "1.1.0",
-  "tag": "test-1.1.0-0b6404a0",
-  "build": "0b6404a0",
-  "sourceRevision": "0b6404a0c13dbcf3c873e03fdf86208ab63d79a9",
-  "publishedAt": "2026-12-05T22:20:25Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-0b6404a0/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-0b6404a0",
-  "bytes": 1814466989,
-  "sha256": "c34bd47387719b39bd367aa8850237de16f9720a58e0748e3a3a610ff1b0be7e",
+  "tag": "test-1.1.0-cc2663a7",
+  "build": "cc2663a7",
+  "sourceRevision": "cc2663a7922fd590814e70b34be5e6529a443a28",
+  "publishedAt": "2026-12-06T06:46:42Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-cc2663a7/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.0-cc2663a7",
+  "bytes": 1814619066,
+  "sha256": "66716836d419a1ad6be5109dba8d49b3038a836bc5d449ec058a800b81b85343",
   "changes": [
-    "Unified the Studio layout with a resizable preview/settings split, consistent placement controls and output bars that stay on one line.",
-    "Updated shared controls, tabs, selection states and dialogs throughout the app.",
-    "Profiles and memberships now open as pages with back navigation. Profile cards support custom theme colors, and plan comparisons use a clearer layout.",
-    "Controller direction pads rock as one part, glossy triggers react to presses, and DualSense lighting and grip seams follow the controller geometry more closely.",
-    "The Creator uses the same factory controller geometry as Studio, desktop and OBS, including the correct boundaries for custom colors and artwork.",
-    "Improved controller and keycap catalog scrolling, artwork loading and saved-design previews.",
-    "Keyboard overlays can show only pressed keys and hide the mouse-movement marker. Saved layout edits and deletions are handled more consistently.",
-    "OBS setup and desktop profiles share one Outputs view. ORBIT can optionally start with Windows.",
-    "The Anima library supports category, series and recent-use filters, with file previews before import.",
-    "Music playback stays visible during brief session failures. Lyrics use verified word timing when available, with fewer redundant frame updates."
+    "Home rotates saved designs and shows current release notes when there is no announcement.",
+    "Controller Studio combines connection, buttons and sticks in one settings tab. Saved controller skins can reopen in the editor.",
+    "Switching a custom controller between Matte and Glossy keeps the lower shell consistent.",
+    "Keyboard Studio separates saved overlays, keyboard designs and mice. Mouse previews load while you browse, and Customize mouse opens the creator directly.",
+    "My profile has a Published designs tab and can share published work to Discord. Community cards link to the same creator profile.",
+    "Settings now includes notification preferences and a single Privacy & safety tab. The Discord panel focuses on support, bug reports and the roadmap.",
+    "Each Anima has its own Desktop and OBS switches. All selected Animas use one OBS source.",
+    "The Discord test-build card includes an updater for existing installations that keeps settings and skins in place."
   ],
   "previous": {
-    "publishedAt": "2026-12-02T16:22:08Z",
-    "id": 466578934,
-    "tag": "test-1.1.0-af07b605",
-    "version": "1.1.0",
-    "build": "af07b605"
+    "publishedAt": "2026-12-05T22:20:25Z",
+    "id": 470698523,
+    "build": "0b6404a0",
+    "tag": "test-1.1.0-0b6404a0",
+    "version": "1.1.0"
+  },
+  "updater": {
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.0-cc2663a7/ORBIT-Test-Update-Windows-x64.exe",
+    "bytes": 51925944,
+    "sha256": "6a131de4fda77364b58afca58328df5bd907f713c0fd9ac0aac85e7a138126fc"
   }
 }
