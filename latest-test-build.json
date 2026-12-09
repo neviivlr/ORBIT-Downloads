@@ -1,40 +1,39 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 474519038,
-  "version": "1.1.13",
-  "tag": "test-1.1.13-3943dbb6",
-  "build": "3943dbb6",
-  "sourceRevision": "3943dbb66650106196578cd8581e83145b3d8bf0",
-  "publishedAt": "2026-12-09T00:41:43Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.13-3943dbb6/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.13-3943dbb6",
-  "bytes": 1814961398,
-  "sha256": "30588f2afca2b377aae409552af8497202e74afba60edbc0c731ab6b1e7de955",
+  "releaseId": 475947825,
+  "version": "1.1.28",
+  "tag": "test-1.1.28-d7e39cd0",
+  "build": "d7e39cd0",
+  "sourceRevision": "d7e39cd0ab75fa6f1894ceea5281b8af555bb11f",
+  "publishedAt": "2026-12-09T23:18:32Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.28-d7e39cd0/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.28-d7e39cd0",
+  "bytes": 1815091082,
+  "sha256": "8fc46b809304641ac6464ae701b0419dde8034dc83e1c2e75f0b627be97f95f8",
   "changes": [
-    "Keyboard RGB: 15 lighting modes, palettes and custom colors, saved per layout for Studio, Desktop and OBS. Two keycap sets let light shine through the legends.",
-    "New TKL with display: an OLED for images, GIFs, time or held keys, and a metal roller that follows Windows volume.",
-    "Keyboard case library: choose the material first, then a floating, classic, chamfered or rounded case. The display only appears on the TKL display case.",
-    "Older saved keyboard layouts with retired bindings open again instead of failing with \"Unknown key binding\".",
-    "Delete your own controller skins from their Studio card, with Undo. Hold Compare in either Skin Creator to see the original.",
-    "Mouse overlays: separate movement indicator size and shape, and button highlights that follow each model's edges.",
-    "Clock preview is centered and sized to the preview area. Size only changes the position preview and the output.",
-    "A custom app accent shows its exact color on buttons, sliders and switches. Text uses a readable shade.",
-    "Home rotates your collection every 12 seconds, pauses on hover or focus and preloads the next group.",
-    "Lyrics match more title variants, retry after errors and show estimated timing for plain lyrics.",
-    "Studio uses settings tabs; Studio formats can be previewed before subscribing. Outputs still follow the active plan.",
-    "Community previews can play animated designs. A redesigned sign-in confirmation appears after Discord or Google, and an email code can reopen an existing account."
+    "Favouriting a design in your library makes its star sparkle. Likes, chat reactions and poll votes show a short heart or sparkle burst; likes and reactions appear at once.",
+    "Feedback has its own button in the title bar, which turns into an icon in narrow windows, and the Home news card links to Feedback and polls.",
+    "Animated designs move in every preview: the Home card, library tiles, Community feeds and keyboards with RGB lighting.",
+    "Floating panels slide over a receding background; navigation, sliders and page changes glide instead of jumping and keep their speed on 30 Hz displays.",
+    "Controller designs render up to about twice as fast with identical pictures. The Anima page opens faster, and Creator artwork follows the pointer while you drag it.",
+    "Keyboards: deeper keycap press, full-size front-legend caps and a smooth 3D roller on the TKL display board.",
+    "The Activity roadmap has a new layout with the next release up front.",
+    "Signing in states that the community rules apply. Sharing a design or an Anima character asks you to confirm that you may share its images.",
+    "When Windows runs out of window resources, ORBIT saves and restarts itself instead of closing. It also recovers from errors in the tray icon and in input reading.",
+    "Floating panels no longer stop responding after they were closed once. A crashed Community or Studio preview page reloads by itself.",
+    "Links in discussions are checked more strictly before they open."
   ],
   "previous": {
-    "id": 471542006,
-    "version": "1.1.2",
-    "tag": "test-1.1.2-6012c12e",
-    "publishedAt": "2026-12-06T21:15:59Z",
-    "build": "6012c12e"
+    "version": "1.1.13",
+    "build": "3943dbb6",
+    "id": 474519038,
+    "publishedAt": "2026-12-09T00:41:43Z",
+    "tag": "test-1.1.13-3943dbb6"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.13-3943dbb6/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.28-d7e39cd0/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "096ae8a42f3ce40d6eace7e016d938ff2024691f96255557832f31aeb1c930d6"
+    "sha256": "53df0a8dcab242259e0ce5762dcbcaea6ed386d690eed8d58d4bf15efa4ec107"
   }
 }
