@@ -1,34 +1,35 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 476585092,
-  "version": "1.1.31",
-  "tag": "test-1.1.31-8747d1df",
-  "build": "8747d1df",
-  "sourceRevision": "8747d1df311464e8a848d6df4100fb7d98ed8780",
-  "publishedAt": "2026-12-10T11:47:53Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.31-8747d1df/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.31-8747d1df",
-  "bytes": 1815119812,
-  "sha256": "cc78e9165d3313b5b4200686417174f9f2993ba3a597b2520b887a60dc1bf2a7",
+  "releaseId": 476668086,
+  "version": "1.1.32",
+  "tag": "test-1.1.32-da791939",
+  "build": "da791939",
+  "sourceRevision": "da7919392a6ea8d84bfb0cac5bee7eb84ba36551",
+  "publishedAt": "2026-12-10T12:57:19Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.32-da791939/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.32-da791939",
+  "bytes": 1815123587,
+  "sha256": "7a7c31ab000cf566d863606da0d24407a0f8fc72c4703fee7a1eb4dbd0c095de",
   "changes": [
-    "Profiles, comments and discussions show two new badges: ORBIT team and Launch Crew. Launch Crew is reserved for the first 15 members who sign in with ORBIT 1.2; this test build does not claim a seat.",
-    "Hovering any badge, including Plus and Pro, shows its name and how it is earned.",
-    "The ORBIT team, Launch Crew, Most liked and Most downloaded badges have a new glossy look with a soft glow in their colour. Under the pointer each one lifts, acts out its symbol (the rocket launches, the heart beats, the orbit spins, the arrow drops) and gives off a few sparks.",
-    "On profile cards, light passes over these badges one after another every few seconds while ORBIT is in front.",
-    "Operators can give and take back the ORBIT team badge from a member's profile page.",
-    "The Most liked badge now goes to community creators only: ORBIT team and operator accounts no longer count, so the ten places pass to the next creators."
+    "The Most downloaded badge shows a solid download arrow that reads better at badge size.",
+    "Long discussions and comment lists build a member's badges only when that member shows one, and each badge's hover card and hover animation only when the pointer first reaches it. Lists with many messages need less memory.",
+    "Screen readers announce how each badge is earned, not only its name.",
+    "The light passing over badges on a profile card stops right away when animations are turned off while the card is open.",
+    "Hovering a badge again while its animation is still playing lets the animation finish instead of starting over.",
+    "When an operator changes the ORBIT team badge but the profile cannot be reloaded, the profile shows the change and says that only the reload failed.",
+    "Only the Studio preview zooms in on a clock without a background. Other previews of the clock keep its normal size."
   ],
   "previous": {
-    "publishedAt": "2026-12-10T02:24:02Z",
-    "id": 476081292,
-    "version": "1.1.30",
-    "tag": "test-1.1.30-75125571",
-    "build": "75125571"
+    "publishedAt": "2026-12-10T11:47:53Z",
+    "version": "1.1.31",
+    "tag": "test-1.1.31-8747d1df",
+    "build": "8747d1df",
+    "id": 476585092
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.31-8747d1df/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.32-da791939/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "8d5b787b7ecc8406bb37245f281d0151d186bac7ab8b7942ebcd48892f6dd015"
+    "sha256": "99b16ab6fa7408c96fd3621b558e405437f5b51d8f6238047725aeff9c50c223"
   }
 }
