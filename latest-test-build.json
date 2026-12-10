@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 476719476,
-  "version": "1.1.33",
-  "tag": "test-1.1.33-cc93f9e5",
-  "build": "cc93f9e5",
-  "sourceRevision": "cc93f9e5d7ed5a0b143cc52d23f6f75754599066",
-  "publishedAt": "2026-12-10T13:38:00Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.33-cc93f9e5/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.33-cc93f9e5",
-  "bytes": 1815140061,
-  "sha256": "828d6697794dce9bd39140b46eed58d1aebc128bd114e1655c71b9a28a08b7e6",
+  "releaseId": 476745478,
+  "version": "1.1.34",
+  "tag": "test-1.1.34-9776b4cc",
+  "build": "9776b4cc",
+  "sourceRevision": "9776b4cc928b82505afdabbd5c47be911caf80d5",
+  "publishedAt": "2026-12-10T13:59:05Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.34-9776b4cc/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.34-9776b4cc",
+  "bytes": 1815142206,
+  "sha256": "d407fb2ddbcc0ae4f19eb13b3ae2d66e142e5d54ce5c06245d1acd857c66fd59",
   "changes": [
-    "The ORBIT team, Launch Crew, Most liked and Most downloaded badges have a new look. Each is a dark jewel in a polished bezel in its own colours, with a lit core, its own motif behind the symbol (an orbit, the glow of a launch, a sunburst, ripples), a gloss and a symbol with a colour gradient.",
-    "The symbols on these badges are drawn bolder, and the Launch Crew badge is red-orange instead of brown-orange.",
-    "New ORBIT Creator badge for the person who made ORBIT: a gold crown on violet in a gold bezel. Two sparks on its corners flare every few seconds while ORBIT is in front. Under the pointer the crown hops and tips from side to side.",
-    "Operators see a button on their own profile page to wear or take off the ORBIT Creator badge. Only one member can wear it. The button works once the community server update for badges is live."
+    "Beside names in profiles, discussions, comments and community design pages, Plus and Pro are now square badges like the honour badges: the plan's ORBIT mark on a jewel in the plan's colours (mint for Plus, violet with a gold-to-violet bezel for Pro), without the text label.",
+    "Under the pointer the Plus and Pro badges lift, catch a sweep of light, give off sparks and spin their orbit once, like the other badges. On profile cards light passes over them with the other badges.",
+    "The labelled Pro badge in the title bar is unchanged.",
+    "Your own name in the community header also shows your badges."
   ],
   "previous": {
-    "id": 476668086,
-    "build": "da791939",
-    "publishedAt": "2026-12-10T12:57:19Z",
-    "version": "1.1.32",
-    "tag": "test-1.1.32-da791939"
+    "publishedAt": "2026-12-10T13:38:00Z",
+    "build": "cc93f9e5",
+    "version": "1.1.33",
+    "id": 476719476,
+    "tag": "test-1.1.33-cc93f9e5"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.33-cc93f9e5/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.34-9776b4cc/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "19f9474d58f4d5293ab54fdce0b11b6c9fd2eed964cd33cd379d6aebaa462f9d"
+    "sha256": "e07b2ea4b2992c11f77e2301d3eef704eb424360d6363b09751308decc62eab0"
   }
 }
