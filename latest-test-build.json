@@ -1,32 +1,30 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 476034240,
-  "version": "1.1.29",
-  "tag": "test-1.1.29-38848248",
-  "build": "38848248",
-  "sourceRevision": "3884824812bd36a4c790063978ac2676dd15835f",
-  "publishedAt": "2026-12-10T01:14:54Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.29-38848248/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.29-38848248",
-  "bytes": 1815092191,
-  "sha256": "eda03efe11db00e42c1652fc7f2bed39bbde119b995c77a884c56fec6d14f44c",
+  "releaseId": 476081292,
+  "version": "1.1.30",
+  "tag": "test-1.1.30-75125571",
+  "build": "75125571",
+  "sourceRevision": "75125571fbfe64ec0fdd3fc159b096d85323f5f6",
+  "publishedAt": "2026-12-10T02:24:02Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.30-75125571/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.30-75125571",
+  "bytes": 1815092660,
+  "sha256": "898bffe11e756f8593385bf57f0d541a1b5700ac19a47ffa3dc6eb3125fd9b0f",
   "changes": [
-    "The poll vote sparkle springs the chosen answer's text instead of the whole row, and it no longer replays later when the poll list could not reload.",
-    "Sparkles and hearts no longer draw over the header when the item they belong to has scrolled out of view.",
-    "Animations stay smooth when several frames in a row arrive late; only a steady 30 Hz display lets them take longer steps.",
-    "The title bar checks again whether the Feedback label fits whenever the navigation or the icons change width, and compact title bar buttons share one height."
+    "Every clock format fills the Studio preview and sits in its middle. A clock without a background zooms to the clock itself instead of appearing small in an empty area.",
+    "The analog clock shows a larger dial in the middle with the date and time zone below it, and its numbers and hands grow with the dial. A clear clock placed in a desktop corner keeps its corner layout."
   ],
   "previous": {
-    "publishedAt": "2026-12-09T23:18:32Z",
-    "build": "d7e39cd0",
-    "tag": "test-1.1.28-d7e39cd0",
-    "id": 475947825,
-    "version": "1.1.28"
+    "build": "38848248",
+    "version": "1.1.29",
+    "publishedAt": "2026-12-10T01:14:54Z",
+    "id": 476034240,
+    "tag": "test-1.1.29-38848248"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.29-38848248/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.30-75125571/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "c9a587e1bea800e33f24c3c5d725a8db066b0d8ff1ca1332ef990da109644ccc"
+    "sha256": "dfa5d84b9775b2dc4ea4bdf4088deed19062005aabbb531f85621c0609bed5f5"
   }
 }
