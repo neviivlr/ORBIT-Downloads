@@ -1,30 +1,35 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 477184363,
-  "version": "1.1.38",
-  "tag": "test-1.1.38-938f65db",
-  "build": "938f65db",
-  "sourceRevision": "938f65dbf878af5cd4f552caa8647ea123aad225",
-  "publishedAt": "2026-12-10T19:24:31Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.38-938f65db/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.38-938f65db",
-  "bytes": 1815200130,
-  "sha256": "c77b8c4ffa8eb9c49b637fe85ff704d2239d8f5c8913c178b8c8a3f52e882f0b",
+  "releaseId": 477298929,
+  "version": "1.1.39",
+  "tag": "test-1.1.39-48404e49",
+  "build": "48404e49",
+  "sourceRevision": "48404e499b105d0315baf69d13bbd70e7277f751",
+  "publishedAt": "2026-12-10T20:49:30Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.39-48404e49/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.39-48404e49",
+  "bytes": 1815207444,
+  "sha256": "ceee3cf1e909ff5fa2d7ba8833949c416db4ddfd011f64cf3a7daef536cee475",
   "changes": [
-    "Animated previews in the ORBIT window pause while another application, such as a game, is in front, and continue when you return to ORBIT. This covers the Home and Studio tiles, community designs and the controller and keyboard previews. Overlays on the desktop keep moving.",
-    "Animated saved keyboard layouts move in their Studio tiles again; an error kept them still."
+    "Opening the keyboard tab in the Studio no longer stutters. While lighting or key animation runs, the keyboard preview reuses prepared images of its keys and light, and prepares them over several frames instead of all at once.",
+    "Page changes in the ORBIT window fade and slide in without scaling the whole page, so they stay smooth.",
+    "The plan badge in the title bar now opens the plan comparison. It shows FREE, PLUS or PRO; the separate ORBIT ring button has been removed.",
+    "The title bar no longer has a Feedback button. Feedback is still available under Settings.",
+    "Polls have been removed; older links to polls open Activity. Community no longer has a Profile tab, because your profile opens from the title bar.",
+    "ORBIT Support members find \"New submissions\" as a third view next to Explore and My submissions.",
+    "Saved keyboard overlays in the Studio can be filtered by device and removed, with a short undo, like controller designs."
   ],
   "previous": {
-    "tag": "test-1.1.37-15087f1f",
-    "publishedAt": "2026-12-10T18:52:31Z",
-    "version": "1.1.37",
-    "id": 477141886,
-    "build": "15087f1f"
+    "build": "938f65db",
+    "id": 477184363,
+    "tag": "test-1.1.38-938f65db",
+    "version": "1.1.38",
+    "publishedAt": "2026-12-10T19:24:31Z"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.38-938f65db/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.39-48404e49/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "f77d893db35a869664cc71c84fa6c13e4658b6835aeb02e2d988e3df0247f3e4"
+    "sha256": "93f204c85baad78790ce9e05d40b4c893011a6eaa1335c5c033532042b20f9cc"
   }
 }
