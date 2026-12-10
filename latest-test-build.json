@@ -1,37 +1,37 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 476946268,
-  "version": "1.1.35",
-  "tag": "test-1.1.35-1fd0e877",
-  "build": "1fd0e877",
-  "sourceRevision": "1fd0e877354f1b66376ef016a85c7dbc8e6a6878",
-  "publishedAt": "2026-12-10T16:15:06Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.35-1fd0e877/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.35-1fd0e877",
-  "bytes": 1815171644,
-  "sha256": "2c308b26fb962ccfd8428f253aca11dd965ce2c9201f230fcde5867895876a7d",
+  "releaseId": 477141886,
+  "version": "1.1.37",
+  "tag": "test-1.1.37-15087f1f",
+  "build": "15087f1f",
+  "sourceRevision": "15087f1f74e53ef514553c5e74b737f5d5048ffc",
+  "publishedAt": "2026-12-10T18:52:31Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.37-15087f1f/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.37-15087f1f",
+  "bytes": 1815197786,
+  "sha256": "1eb7d451f0a6582883edbf07de9f78162c6cdac4e330915c9742508e1ee4b7a0",
   "changes": [
-    "The ORBIT Team badge is now called ORBIT Support and shows a headset, because its members help in the community rather than build ORBIT.",
-    "ORBIT Support members now also compete for Most liked and can take a Launch Crew seat; only operators and the ORBIT Creator stay out.",
-    "Operators and ORBIT Support members see \"New submissions\" on the community designs page with the number waiting. It lists the newest submissions first, with the same package, preview and profile picture checks as moderation, and lets them publish or reject with a reason.",
-    "A Windows notification names each new submission once, and the first check after ORBIT starts sums up what arrived in the meantime. Clicking it opens New submissions.",
-    "Name effects: Gradient now shows the chosen colours as they are, so yellow to black stays yellow to black; very dark tones keep just enough light to read and get a soft halo.",
-    "Neon was removed because it looked too much like Glow. Glow is now stronger, and profiles that still use Neon are shown with Glow.",
-    "Shimmer is clearly visible: a wide light band sweeps across the coloured name and the name flashes as it passes.",
-    "New animated fire names: Violet fire for Pro, Support fire in the ORBIT Support colour for Support members, and Gold fire for the ORBIT Creator.",
-    "Support reviews, the Most liked change and the fire names need the matching community server update to take effect."
+    "The keyboard overlay needs far less graphics power with moving RGB lighting. Each key is kept as an image matched to the screen pixels, and the light is mixed into two layers instead of one mask per key. On the test PC a moving wave dropped from about 29 % to 5 % GPU load on the full layout and from about 38 % to 7 % on the TKL layout, and processor load fell as well.",
+    "Moving keyboard lighting and animated keys follow the display's frames at about 60 per second, so they move evenly instead of at an uneven 30 to 40 frames.",
+    "About 20 seconds after ORBIT goes to the tray or is minimised, it returns unused memory to Windows once, so games get more RAM. Opening the window again works as before.",
+    "Profile badges no longer keep the window redrawing between their light sweeps.",
+    "The official ORBIT website link in announcements can now be opened.",
+    "A submission notice opened later from the Windows notification centre still opens New submissions.",
+    "Long design names in submission notices are shortened without breaking emoji.",
+    "ORBIT Support members reject a submission with a dialog titled \"Reject submission\".",
+    "ORBIT Support members will no longer see or decide on their own submissions once the matching community server update is live; another team member reviews them."
   ],
   "previous": {
-    "version": "1.1.34",
-    "publishedAt": "2026-12-10T13:59:05Z",
-    "build": "9776b4cc",
-    "tag": "test-1.1.34-9776b4cc",
-    "id": 476745478
+    "publishedAt": "2026-12-10T16:15:06Z",
+    "tag": "test-1.1.35-1fd0e877",
+    "id": 476946268,
+    "version": "1.1.35",
+    "build": "1fd0e877"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.35-1fd0e877/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.37-15087f1f/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "8e514480be13cc3cdf7a3819cbf6df452633a12ba2a7540749c06217016d8dfb"
+    "sha256": "3255c9352fe8e940423832b8f4cc37014d537f536581ca8a9b4d3303c650fa45"
   }
 }
