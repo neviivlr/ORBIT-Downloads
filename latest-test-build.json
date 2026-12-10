@@ -1,37 +1,30 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 477141886,
-  "version": "1.1.37",
-  "tag": "test-1.1.37-15087f1f",
-  "build": "15087f1f",
-  "sourceRevision": "15087f1f74e53ef514553c5e74b737f5d5048ffc",
-  "publishedAt": "2026-12-10T18:52:31Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.37-15087f1f/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.37-15087f1f",
-  "bytes": 1815197786,
-  "sha256": "1eb7d451f0a6582883edbf07de9f78162c6cdac4e330915c9742508e1ee4b7a0",
+  "releaseId": 477184363,
+  "version": "1.1.38",
+  "tag": "test-1.1.38-938f65db",
+  "build": "938f65db",
+  "sourceRevision": "938f65dbf878af5cd4f552caa8647ea123aad225",
+  "publishedAt": "2026-12-10T19:24:31Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.38-938f65db/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.38-938f65db",
+  "bytes": 1815200130,
+  "sha256": "c77b8c4ffa8eb9c49b637fe85ff704d2239d8f5c8913c178b8c8a3f52e882f0b",
   "changes": [
-    "The keyboard overlay needs far less graphics power with moving RGB lighting. Each key is kept as an image matched to the screen pixels, and the light is mixed into two layers instead of one mask per key. On the test PC a moving wave dropped from about 29 % to 5 % GPU load on the full layout and from about 38 % to 7 % on the TKL layout, and processor load fell as well.",
-    "Moving keyboard lighting and animated keys follow the display's frames at about 60 per second, so they move evenly instead of at an uneven 30 to 40 frames.",
-    "About 20 seconds after ORBIT goes to the tray or is minimised, it returns unused memory to Windows once, so games get more RAM. Opening the window again works as before.",
-    "Profile badges no longer keep the window redrawing between their light sweeps.",
-    "The official ORBIT website link in announcements can now be opened.",
-    "A submission notice opened later from the Windows notification centre still opens New submissions.",
-    "Long design names in submission notices are shortened without breaking emoji.",
-    "ORBIT Support members reject a submission with a dialog titled \"Reject submission\".",
-    "ORBIT Support members will no longer see or decide on their own submissions once the matching community server update is live; another team member reviews them."
+    "Animated previews in the ORBIT window pause while another application, such as a game, is in front, and continue when you return to ORBIT. This covers the Home and Studio tiles, community designs and the controller and keyboard previews. Overlays on the desktop keep moving.",
+    "Animated saved keyboard layouts move in their Studio tiles again; an error kept them still."
   ],
   "previous": {
-    "publishedAt": "2026-12-10T16:15:06Z",
-    "tag": "test-1.1.35-1fd0e877",
-    "id": 476946268,
-    "version": "1.1.35",
-    "build": "1fd0e877"
+    "tag": "test-1.1.37-15087f1f",
+    "publishedAt": "2026-12-10T18:52:31Z",
+    "version": "1.1.37",
+    "id": 477141886,
+    "build": "15087f1f"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.37-15087f1f/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.38-938f65db/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "3255c9352fe8e940423832b8f4cc37014d537f536581ca8a9b4d3303c650fa45"
+    "sha256": "f77d893db35a869664cc71c84fa6c13e4658b6835aeb02e2d988e3df0247f3e4"
   }
 }
