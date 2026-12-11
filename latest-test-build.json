@@ -1,33 +1,32 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478670988,
-  "version": "1.1.48",
-  "tag": "test-1.1.48-6df3be23",
-  "build": "6df3be23",
-  "sourceRevision": "6df3be2364254a92a45355a3bbacb69f4582d701",
-  "publishedAt": "2026-12-11T18:38:21Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.48-6df3be23/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.48-6df3be23",
-  "bytes": 1815286948,
-  "sha256": "8421fbe2d9f065af1ce7fa9cdf070d02a9199780cf8e73c3aea966d98ee33ebd",
+  "releaseId": 478994530,
+  "version": "1.1.49",
+  "tag": "test-1.1.49-e2fa7ea2",
+  "build": "e2fa7ea2",
+  "sourceRevision": "e2fa7ea2b9dd578e1cf400cd24247a2f8d703bd0",
+  "publishedAt": "2026-12-11T23:52:58Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.49-e2fa7ea2/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.49-e2fa7ea2",
+  "bytes": 1815366682,
+  "sha256": "39926dc6a5f8bf560bf12f96e2cfc5ec767e2e37571ed14d68c3536b6fae4e09",
   "changes": [
-    "The red dot for unread news now also appears on the Home and Community tabs in the top bar.",
-    "The plans page offers monthly and yearly billing. Yearly shows its saving compared with paying monthly: 15% for Plus and 16% for Pro.",
-    "Prices appear in dollars, euros or pounds depending on your Windows region. The Microsoft Store edition shows the Store's own price for your market.",
-    "Plus and Pro are prepared as Microsoft Store subscriptions. A plan is only unlocked by an active Store license, never by the purchase dialog alone, and it ends when the license expires or is refunded. Buying starts with the Store release.",
-    "The website shows the same monthly and yearly prices with the saving and uses your region's currency."
+    "Open My messages directly below My profile in the profile menu. Unread support replies add a small dot to the existing profile button.",
+    "Feedback and bug reports now have a subject and open a private conversation with ORBIT support. Both sides can reply and read the complete history.",
+    "Conversations use the existing ORBIT popup frame and adapt to narrow windows. There are no direct messages between community members.",
+    "Authorized support accounts can use the support inbox, resolve reports and reopen them. A new reply also reopens a resolved report."
   ],
   "previous": {
-    "build": "7e6d554b",
-    "tag": "test-1.1.47-7e6d554b",
-    "id": 478639422,
-    "publishedAt": "2026-12-11T18:10:25Z",
-    "version": "1.1.47"
+    "version": "1.1.48",
+    "id": 478670988,
+    "tag": "test-1.1.48-6df3be23",
+    "build": "6df3be23",
+    "publishedAt": "2026-12-11T18:38:21Z"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.48-6df3be23/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.49-e2fa7ea2/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "c66b8e3a0cb631b2498ee7c8fdce15066b23f965d6f9e4dacd00e060e79948f2"
+    "sha256": "5a3415d14c4d645bd53c42e84c179d38726bccc7e163ee1f7236d2cff43a68e2"
   }
 }
