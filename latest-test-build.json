@@ -1,30 +1,31 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478314583,
-  "version": "1.1.43",
-  "tag": "test-1.1.43-049f45ad",
-  "build": "049f45ad",
-  "sourceRevision": "049f45ad9e1b81301f0b2bb65085c28d0f340eff",
-  "publishedAt": "2026-12-11T14:33:13Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.43-049f45ad/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.43-049f45ad",
-  "bytes": 1815226799,
-  "sha256": "664ce9833b3a21f7cea05c4c7e58215cc4e49f72cf18a577e52a32fb9aae23e3",
+  "releaseId": 478509991,
+  "version": "1.1.44",
+  "tag": "test-1.1.44-956f0fb9",
+  "build": "956f0fb9",
+  "sourceRevision": "956f0fb99e5bf6bbcb17a2c5873a290a36b9a5d1",
+  "publishedAt": "2026-12-11T16:45:37Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.44-956f0fb9/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.44-956f0fb9",
+  "bytes": 1815246415,
+  "sha256": "ece4508f7b4c85f67d6e4d00d60ca8d9b3f7f4bc04f89070f89a521eff218d55",
   "changes": [
-    "When ORBIT waits in the tray, it now also empties its caches of decoded skin, controller and keyboard images, together with the images derived from them. Opening the controller design library had kept about 150 MB of them. Anything that is still shown, for example by an overlay, stays. Everything else is loaded again when a page needs it.",
-    "The tray memory relief runs a second short pass a few seconds after the first one, because Windows only releases part of the image memory after the first pass. In our measurement after visiting all main pages, ORBIT in the tray went from about 560 MB to about 370 MB of private memory."
+    "Share a controller design directly from Studio: right-click the design, choose Share to Discord, review the model preview and publish it to the ORBIT showcase.",
+    "Animated skins use looping GIF previews with their original frame timing and transparent edges. Static skins use PNG previews.",
+    "Showcase, suggestions and community support are now text channels. Upload forms, appreciations, votes and private support tickets remain available."
   ],
   "previous": {
-    "id": 477652793,
-    "publishedAt": "2026-12-11T04:00:01Z",
-    "tag": "test-1.1.42-8df23e44",
-    "version": "1.1.42",
-    "build": "8df23e44"
+    "id": 478314583,
+    "build": "049f45ad",
+    "publishedAt": "2026-12-11T14:33:13Z",
+    "tag": "test-1.1.43-049f45ad",
+    "version": "1.1.43"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.43-049f45ad/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.44-956f0fb9/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "d3f5b5ed66ac7ca2e37e07d3fdd22a7493d68a9c8247ee21f4fc4c765fd19834"
+    "sha256": "f5cf3e604f33a3e0445f2a3b2f5120833f0049bded7e6ff583df7adc57b627f4"
   }
 }
