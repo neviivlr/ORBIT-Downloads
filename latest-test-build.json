@@ -1,30 +1,31 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478531635,
-  "version": "1.1.45",
-  "tag": "test-1.1.45-a6b3be2f",
-  "build": "a6b3be2f",
-  "sourceRevision": "a6b3be2fdafdbddb6a454a745575a73292fd7c2d",
-  "publishedAt": "2026-12-11T17:03:37Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.45-a6b3be2f/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.45-a6b3be2f",
-  "bytes": 1815251692,
-  "sha256": "d4a75c8eb898552f3fff70cc9d24939f0d4e67692e2b37a4d25db2270442d704",
+  "releaseId": 478567919,
+  "version": "1.1.46",
+  "tag": "test-1.1.46-b803f659",
+  "build": "b803f659",
+  "sourceRevision": "b803f6595be3804a186d1de9481771a89e039b8b",
+  "publishedAt": "2026-12-11T17:27:12Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.46-b803f659/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.46-b803f659",
+  "bytes": 1815252190,
+  "sha256": "3027b0a5f6019ead87cb7ca4cc07e72b23fb95c82dd12678d1fe2772fcc31c4c",
   "changes": [
-    "The controller check of the first-start tutorial now only follows input while the ORBIT window is active. Before, it asked Windows for every displayed frame even while ORBIT waited behind another application, which kept ORBIT drawing at the display rate (240 times per second on a 240 Hz monitor) and cost about a third of a CPU core until the tutorial step was finished.",
-    "Buttons pressed while another application is in front no longer count for that tutorial step. A controller that was connected or disconnected in the meantime is still recognised when you return to ORBIT."
+    "While another application, for example a game, is in front, the live controller previews in the ORBIT window (Home card, Studio and Creator preview) no longer follow the connected controller.",
+    "Before, they redrew the ORBIT window for every displayed frame whenever a controller was connected, which used several percent of a CPU core behind the game. The controller overlays over the game keep following the controller as before.",
+    "When you return to ORBIT, the previews follow the controller again right away."
   ],
   "previous": {
-    "version": "1.1.44",
-    "tag": "test-1.1.44-956f0fb9",
-    "publishedAt": "2026-12-11T16:45:37Z",
-    "id": 478509991,
-    "build": "956f0fb9"
+    "version": "1.1.45",
+    "id": 478531635,
+    "tag": "test-1.1.45-a6b3be2f",
+    "publishedAt": "2026-12-11T17:03:37Z",
+    "build": "a6b3be2f"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.45-a6b3be2f/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.46-b803f659/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "938f5c354352929a571c0fa749865694350403561d4c819f43c329001b4ed21f"
+    "sha256": "a445eaf02d16626196dc7d3b03b29cb7e77fabe7423167526d4a06f0b121eeef"
   }
 }
