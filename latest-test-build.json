@@ -1,31 +1,31 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478567919,
-  "version": "1.1.46",
-  "tag": "test-1.1.46-b803f659",
-  "build": "b803f659",
-  "sourceRevision": "b803f6595be3804a186d1de9481771a89e039b8b",
-  "publishedAt": "2026-12-11T17:27:12Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.46-b803f659/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.46-b803f659",
-  "bytes": 1815252190,
-  "sha256": "3027b0a5f6019ead87cb7ca4cc07e72b23fb95c82dd12678d1fe2772fcc31c4c",
+  "releaseId": 478639422,
+  "version": "1.1.47",
+  "tag": "test-1.1.47-7e6d554b",
+  "build": "7e6d554b",
+  "sourceRevision": "7e6d554b7c5a5edcdfcf9c8e573c5a13a0142cdb",
+  "publishedAt": "2026-12-11T18:10:25Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.47-7e6d554b/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.47-7e6d554b",
+  "bytes": 1815251410,
+  "sha256": "083c341c57f43e688f5705347b4937c60b342ccd22c72ffc8522c4bf69dfa7ca",
   "changes": [
-    "While another application, for example a game, is in front, the live controller previews in the ORBIT window (Home card, Studio and Creator preview) no longer follow the connected controller.",
-    "Before, they redrew the ORBIT window for every displayed frame whenever a controller was connected, which used several percent of a CPU core behind the game. The controller overlays over the game keep following the controller as before.",
-    "When you return to ORBIT, the previews follow the controller again right away."
+    "Discord showcase previews render the controller model at 1280 × 760 instead of thumbnail resolution.",
+    "Animated showcase uploads use full-colour WebP with transparency and original frame timing, avoiding GIF palette grain.",
+    "Showcase and suggestion posts stay in their text channel without creating separate discussion threads. Likes, votes and post links remain available."
   ],
   "previous": {
-    "version": "1.1.45",
-    "id": 478531635,
-    "tag": "test-1.1.45-a6b3be2f",
-    "publishedAt": "2026-12-11T17:03:37Z",
-    "build": "a6b3be2f"
+    "id": 478567919,
+    "version": "1.1.46",
+    "build": "b803f659",
+    "tag": "test-1.1.46-b803f659",
+    "publishedAt": "2026-12-11T17:27:12Z"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.46-b803f659/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.47-7e6d554b/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "a445eaf02d16626196dc7d3b03b29cb7e77fabe7423167526d4a06f0b121eeef"
+    "sha256": "83b8c5cd2c5963921b0e52cc1b4c0a04c584fb877f4128c541f16d18c87f8b95"
   }
 }
