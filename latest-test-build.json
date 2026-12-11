@@ -1,31 +1,30 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478509991,
-  "version": "1.1.44",
-  "tag": "test-1.1.44-956f0fb9",
-  "build": "956f0fb9",
-  "sourceRevision": "956f0fb99e5bf6bbcb17a2c5873a290a36b9a5d1",
-  "publishedAt": "2026-12-11T16:45:37Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.44-956f0fb9/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.44-956f0fb9",
-  "bytes": 1815246415,
-  "sha256": "ece4508f7b4c85f67d6e4d00d60ca8d9b3f7f4bc04f89070f89a521eff218d55",
+  "releaseId": 478531635,
+  "version": "1.1.45",
+  "tag": "test-1.1.45-a6b3be2f",
+  "build": "a6b3be2f",
+  "sourceRevision": "a6b3be2fdafdbddb6a454a745575a73292fd7c2d",
+  "publishedAt": "2026-12-11T17:03:37Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.45-a6b3be2f/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.45-a6b3be2f",
+  "bytes": 1815251692,
+  "sha256": "d4a75c8eb898552f3fff70cc9d24939f0d4e67692e2b37a4d25db2270442d704",
   "changes": [
-    "Share a controller design directly from Studio: right-click the design, choose Share to Discord, review the model preview and publish it to the ORBIT showcase.",
-    "Animated skins use looping GIF previews with their original frame timing and transparent edges. Static skins use PNG previews.",
-    "Showcase, suggestions and community support are now text channels. Upload forms, appreciations, votes and private support tickets remain available."
+    "The controller check of the first-start tutorial now only follows input while the ORBIT window is active. Before, it asked Windows for every displayed frame even while ORBIT waited behind another application, which kept ORBIT drawing at the display rate (240 times per second on a 240 Hz monitor) and cost about a third of a CPU core until the tutorial step was finished.",
+    "Buttons pressed while another application is in front no longer count for that tutorial step. A controller that was connected or disconnected in the meantime is still recognised when you return to ORBIT."
   ],
   "previous": {
-    "id": 478314583,
-    "build": "049f45ad",
-    "publishedAt": "2026-12-11T14:33:13Z",
-    "tag": "test-1.1.43-049f45ad",
-    "version": "1.1.43"
+    "version": "1.1.44",
+    "tag": "test-1.1.44-956f0fb9",
+    "publishedAt": "2026-12-11T16:45:37Z",
+    "id": 478509991,
+    "build": "956f0fb9"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.44-956f0fb9/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.45-a6b3be2f/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "f5cf3e604f33a3e0445f2a3b2f5120833f0049bded7e6ff583df7adc57b627f4"
+    "sha256": "938f5c354352929a571c0fa749865694350403561d4c819f43c329001b4ed21f"
   }
 }
