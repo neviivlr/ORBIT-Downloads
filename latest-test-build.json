@@ -1,31 +1,33 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478639422,
-  "version": "1.1.47",
-  "tag": "test-1.1.47-7e6d554b",
-  "build": "7e6d554b",
-  "sourceRevision": "7e6d554b7c5a5edcdfcf9c8e573c5a13a0142cdb",
-  "publishedAt": "2026-12-11T18:10:25Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.47-7e6d554b/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.47-7e6d554b",
-  "bytes": 1815251410,
-  "sha256": "083c341c57f43e688f5705347b4937c60b342ccd22c72ffc8522c4bf69dfa7ca",
+  "releaseId": 478670988,
+  "version": "1.1.48",
+  "tag": "test-1.1.48-6df3be23",
+  "build": "6df3be23",
+  "sourceRevision": "6df3be2364254a92a45355a3bbacb69f4582d701",
+  "publishedAt": "2026-12-11T18:38:21Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.48-6df3be23/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.48-6df3be23",
+  "bytes": 1815286948,
+  "sha256": "8421fbe2d9f065af1ce7fa9cdf070d02a9199780cf8e73c3aea966d98ee33ebd",
   "changes": [
-    "Discord showcase previews render the controller model at 1280 × 760 instead of thumbnail resolution.",
-    "Animated showcase uploads use full-colour WebP with transparency and original frame timing, avoiding GIF palette grain.",
-    "Showcase and suggestion posts stay in their text channel without creating separate discussion threads. Likes, votes and post links remain available."
+    "The red dot for unread news now also appears on the Home and Community tabs in the top bar.",
+    "The plans page offers monthly and yearly billing. Yearly shows its saving compared with paying monthly: 15% for Plus and 16% for Pro.",
+    "Prices appear in dollars, euros or pounds depending on your Windows region. The Microsoft Store edition shows the Store's own price for your market.",
+    "Plus and Pro are prepared as Microsoft Store subscriptions. A plan is only unlocked by an active Store license, never by the purchase dialog alone, and it ends when the license expires or is refunded. Buying starts with the Store release.",
+    "The website shows the same monthly and yearly prices with the saving and uses your region's currency."
   ],
   "previous": {
-    "id": 478567919,
-    "version": "1.1.46",
-    "build": "b803f659",
-    "tag": "test-1.1.46-b803f659",
-    "publishedAt": "2026-12-11T17:27:12Z"
+    "build": "7e6d554b",
+    "tag": "test-1.1.47-7e6d554b",
+    "id": 478639422,
+    "publishedAt": "2026-12-11T18:10:25Z",
+    "version": "1.1.47"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.47-7e6d554b/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.48-6df3be23/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "83b8c5cd2c5963921b0e52cc1b4c0a04c584fb877f4128c541f16d18c87f8b95"
+    "sha256": "c66b8e3a0cb631b2498ee7c8fdce15066b23f965d6f9e4dacd00e060e79948f2"
   }
 }
