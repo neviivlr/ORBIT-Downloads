@@ -1,31 +1,33 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 477415123,
-  "version": "1.1.40",
-  "tag": "test-1.1.40-4b84255f",
-  "build": "4b84255f",
-  "sourceRevision": "4b84255f97009eb288184cc60b5cca9f32327f04",
-  "publishedAt": "2026-12-10T22:40:24Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.40-4b84255f/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.40-4b84255f",
-  "bytes": 1815206536,
-  "sha256": "851792af36d71da63ab7fe0fb3f25a1f4912e3dce5f7d415e8d564b100a8a950",
+  "releaseId": 477632337,
+  "version": "1.1.41",
+  "tag": "test-1.1.41-d32407db",
+  "build": "d32407db",
+  "sourceRevision": "d32407dbb08cf6cb333813a968b38a90bc31fd2b",
+  "publishedAt": "2026-12-11T03:30:11Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.41-d32407db/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.41-d32407db",
+  "bytes": 1815219222,
+  "sha256": "acde3027d80ae1d7d91ce2f89d90830c98e7b4c9d705f8ed7c58740da39fe0ee",
   "changes": [
-    "Switching to the keyboard tab in the Studio is smooth again with static lighting such as Spectrum. The preview keeps its light as prepared images, so the page no longer drops to about 10 frames per second while it slides in.",
-    "An animated GIF on a keyboard display now only redraws the display. Previously every GIF frame redrew the whole keyboard with its lighting, which held the Studio at about 15 frames per second.",
-    "ORBIT no longer asks the server for polls every minute, since polls have been removed."
+    "The keyboard overlay with moving lighting needs far less processor time: in our measurement a TKL keyboard with Wave lighting went from about 45 % to about 10 % of one processor core. The keys and the case are joined into one image whenever they change, and the light is mixed about three times faster with the same result.",
+    "The keyboard overlay now stays on the graphics card for its transparency instead of copying every frame back into memory. Clicks still pass through a locked keyboard overlay. With Windows transparency effects switched off, the previous method is used.",
+    "ORBIT in the tray after the window was used: the animated ORBIT logo no longer keeps the drawing loop running, so the load went from about 2–3 % to about 0.1–0.3 % of one processor core in our measurement. Music, clock and Anima previews that are not on screen are closed in the tray (threads from about 150 to about 35) and open again when their page is visited.",
+    "Background Studio work waits for the window to be opened again instead of checking every 750 ms.",
+    "While ORBIT waits in the tray and no window or overlay shows the controller, controller input stops completely after ten seconds and starts again when it is needed. Previously it kept processing every controller report, for example during a game."
   ],
   "previous": {
-    "id": 477298929,
-    "build": "48404e49",
-    "version": "1.1.39",
-    "tag": "test-1.1.39-48404e49",
-    "publishedAt": "2026-12-10T20:49:30Z"
+    "version": "1.1.40",
+    "id": 477415123,
+    "build": "4b84255f",
+    "tag": "test-1.1.40-4b84255f",
+    "publishedAt": "2026-12-10T22:40:24Z"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.40-4b84255f/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.41-d32407db/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "87772431c98c2f9b6cb19d1750d46fd457b7f8fadc94fedf7fb5f3a9913a57d7"
+    "sha256": "8a74d1cf2f0bff0beb89db1f19e9681a0351c5a6c4e6ea19be7403bca9791630"
   }
 }
