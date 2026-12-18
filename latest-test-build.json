@@ -1,32 +1,33 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 478994530,
-  "version": "1.1.49",
-  "tag": "test-1.1.49-e2fa7ea2",
-  "build": "e2fa7ea2",
-  "sourceRevision": "e2fa7ea2b9dd578e1cf400cd24247a2f8d703bd0",
-  "publishedAt": "2026-12-11T23:52:58Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.49-e2fa7ea2/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.1.49-e2fa7ea2",
-  "bytes": 1815366682,
-  "sha256": "39926dc6a5f8bf560bf12f96e2cfc5ec767e2e37571ed14d68c3536b6fae4e09",
+  "releaseId": 488436440,
+  "version": "1.2.11",
+  "tag": "test-1.2.11-adb8312c",
+  "build": "adb8312c",
+  "sourceRevision": "adb8312c1e9fa85b8ff83cc9baad028c6829754b",
+  "publishedAt": "2026-12-18T20:32:19Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.11-adb8312c/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.2.11-adb8312c",
+  "bytes": 1807713396,
+  "sha256": "b58420b4086a1ea1ada8149275b4f95df53388997149e6e3dc2eb7e662f9a3fa",
   "changes": [
-    "Open My messages directly below My profile in the profile menu. Unread support replies add a small dot to the existing profile button.",
-    "Feedback and bug reports now have a subject and open a private conversation with ORBIT support. Both sides can reply and read the complete history.",
-    "Conversations use the existing ORBIT popup frame and adapt to narrow windows. There are no direct messages between community members.",
-    "Authorized support accounts can use the support inbox, resolve reports and reopen them. A new reply also reopens a resolved report."
+    "ORBIT now uses the Windows package location to find controller models and skins. It retries the library at startup if files are temporarily unavailable.",
+    "If the models are missing, Studio labels the fallback as Basic view and shows a support code.",
+    "ORBIT retries saving settings when another process briefly locks the profile. Hover over a save error to see what happened.",
+    "Animated controller skins are available on the Free plan, including GIF and WebP playback on desktop and in OBS.",
+    "First-time setup now shows how to add an OBS Browser Source and when to use borderless or windowed mode."
   ],
   "previous": {
-    "version": "1.1.48",
-    "id": 478670988,
-    "tag": "test-1.1.48-6df3be23",
-    "build": "6df3be23",
-    "publishedAt": "2026-12-11T18:38:21Z"
+    "build": "e2fa7ea2",
+    "version": "1.1.49",
+    "tag": "test-1.1.49-e2fa7ea2",
+    "publishedAt": "2026-12-11T23:52:58Z",
+    "id": 478994530
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.1.49-e2fa7ea2/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.11-adb8312c/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "5a3415d14c4d645bd53c42e84c179d38726bccc7e163ee1f7236d2cff43a68e2"
+    "sha256": "a26f8c8513403f7b1e6804ea7a7897355f681d302a4ae0ab178be79362dbfcf1"
   }
 }
