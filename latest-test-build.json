@@ -1,33 +1,36 @@
 {
   "schema": 1,
   "language": "en",
-  "releaseId": 488436440,
-  "version": "1.2.11",
-  "tag": "test-1.2.11-adb8312c",
-  "build": "adb8312c",
-  "sourceRevision": "adb8312c1e9fa85b8ff83cc9baad028c6829754b",
-  "publishedAt": "2026-12-18T20:32:19Z",
-  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.11-adb8312c/ORBIT-Test-Windows-x64.zip",
-  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.2.11-adb8312c",
-  "bytes": 1807713396,
-  "sha256": "b58420b4086a1ea1ada8149275b4f95df53388997149e6e3dc2eb7e662f9a3fa",
+  "releaseId": 489545490,
+  "version": "1.2.13",
+  "tag": "test-1.2.13-14176e71",
+  "build": "14176e71",
+  "sourceRevision": "14176e71e37ae1128959e7383ea1c0685d424fed",
+  "publishedAt": "2026-12-19T23:38:46Z",
+  "downloadUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.13-14176e71/ORBIT-Test-Windows-x64.zip",
+  "notesUrl": "https://github.com/neviivlr/ORBIT-Downloads/releases/tag/test-1.2.13-14176e71",
+  "bytes": 1829286870,
+  "sha256": "63b2039505e11b932d8b76520124881e73bc2ac6f9bc91dcf2a22900746106a0",
   "changes": [
-    "ORBIT now uses the Windows package location to find controller models and skins. It retries the library at startup if files are temporarily unavailable.",
-    "If the models are missing, Studio labels the fallback as Basic view and shows a support code.",
-    "ORBIT retries saving settings when another process briefly locks the profile. Hover over a save error to see what happened.",
-    "Animated controller skins are available on the Free plan, including GIF and WebP playback on desktop and in OBS.",
-    "First-time setup now shows how to add an OBS Browser Source and when to use borderless or windowed mode."
+    "Download an editable ZIP for any of the six controller models in Studio > Controller > Create skin. Every part has its own PNG, including pressed states.",
+    "Edit the PNG outlines or move parts in skin.json, then use Import skin to create a separate skin. Share it in Community to make the same shape available to other members after review.",
+    "Select an artwork layer to move it again in the controller editor. Press Backspace to remove artwork from selected parts.",
+    "Raised DualSense triggers move smoothly with analog pressure. DualShock 4 touchpad artwork stays visible during presses.",
+    "Community designs, discussions and messages now use the same profile pictures and name effects.",
+    "The six-step first-run tour is optional, and the OBS button opens a short animated Browser Source guide.",
+    "Email sign-in has separate code boxes and supports pasting the whole code when available.",
+    "Known errors show a support code, suggested next steps and a way to copy diagnostics."
   ],
   "previous": {
-    "build": "e2fa7ea2",
-    "version": "1.1.49",
-    "tag": "test-1.1.49-e2fa7ea2",
-    "publishedAt": "2026-12-11T23:52:58Z",
-    "id": 478994530
+    "build": "adb8312c",
+    "id": 488436440,
+    "tag": "test-1.2.11-adb8312c",
+    "version": "1.2.11",
+    "publishedAt": "2026-12-18T20:32:19Z"
   },
   "updater": {
-    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.11-adb8312c/ORBIT-Test-Update-Windows-x64.exe",
+    "url": "https://github.com/neviivlr/ORBIT-Downloads/releases/download/test-1.2.13-14176e71/ORBIT-Test-Update-Windows-x64.exe",
     "bytes": 51925946,
-    "sha256": "a26f8c8513403f7b1e6804ea7a7897355f681d302a4ae0ab178be79362dbfcf1"
+    "sha256": "d50b0709dff7e3adedf7144631eadb6808550fd94dac71f53bef47f0ef629060"
   }
 }
